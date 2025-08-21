@@ -4,7 +4,7 @@ A simple password generator built with **HTML, CSS, and JavaScript**.
 It allows users to generate strong random passwords of custom length and copy them to the clipboard with one click.
 
 ## 🌍 Deployed Link
-[Live Demo](https://your-deployed-link-here.com)
+[Live Demo](https://random-password-generator-six-sand.vercel.app/)
 
 ## ✨ Features
 - Set password length using an input box  
